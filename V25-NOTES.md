@@ -1,0 +1,1 @@
+V25 : règlement plus strict des marchés double chance et BTTS ; un marché inconnu ne conserve plus une ancienne validation lorsque le résultat est traité. Huit assertions synthétiques réussies, compilation TypeScript isolée. Pas de compilation Android, de connexion API réelle, de refonte graphique ou de modification des paiements. SDK et backend HTTPS absents lors du diagnostic.
