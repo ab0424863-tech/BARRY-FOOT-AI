@@ -1,0 +1,1 @@
+V19: diagnostic de calibration par tranches de 10 points, exclusion des sélections annulées et des doublons contradictoires. Six assertions sur données simulées. Pas de calibration réelle ni modification des probabilités. SDK/Gradle absents; aucune compilation APK. API et paiements non validés. Design inchangé.
