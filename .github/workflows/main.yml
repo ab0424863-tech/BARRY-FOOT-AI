@@ -20,10 +20,8 @@ jobs:
           distribution: temurin
           java-version: '21'
 
-      - name: Verify Android SDK
-        run: |
-          echo "$ANDROID_HOME"
-          sdkmanager --version
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
 
       - name: Install dependencies
         run: npm install
