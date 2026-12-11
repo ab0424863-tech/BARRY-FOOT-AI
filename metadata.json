@@ -1,0 +1,6 @@
+{
+  "name": "FOOT AI PRO",
+  "description": "Application professionnelle de pronostics et d'analyse intelligente des matchs de football avec probabilités précises, statistiques complètes et PWA pour Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
