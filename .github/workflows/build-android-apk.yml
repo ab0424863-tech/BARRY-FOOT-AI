@@ -1,0 +1,31 @@
+name: Build BARRY FOOT AI Android APK
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: android-actions/setup-android@v3
+      - run: sdkmanager 'platforms;android-35' 'build-tools;35.0.0' 'platform-tools'
+      - name: Build and verify debug APK
+        env:
+          VITE_API_BASE_URL: ${{ vars.VITE_API_BASE_URL }}
+        run: bash scripts/build-android-apk.sh
+      - run: cd public/downloads && sha256sum -c BARRY-FOOT-AI.apk.sha256
+      - uses: actions/upload-artifact@v4
+        with:
+          name: BARRY-FOOT-AI-APK
+          path: |
+            public/downloads/BARRY-FOOT-AI.apk
+            public/downloads/BARRY-FOOT-AI.apk.sha256
+          if-no-files-found: error
