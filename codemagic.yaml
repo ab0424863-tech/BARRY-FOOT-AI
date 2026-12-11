@@ -1,0 +1,18 @@
+workflows:
+  android-apk:
+    name: BARRY FOOT AI Android
+    instance_type: linux_x2
+    max_build_duration: 45
+    environment:
+      node: 22
+      java: 21
+    scripts:
+      - name: Install Android SDK and build
+        script: |
+          set -eu
+          yes | sdkmanager --licenses >/dev/null || true
+          sdkmanager 'platforms;android-35' 'build-tools;35.0.0' 'platform-tools'
+          bash scripts/build-android-apk.sh
+    artifacts:
+      - public/downloads/BARRY-FOOT-AI.apk
+      - public/downloads/BARRY-FOOT-AI.apk.sha256
