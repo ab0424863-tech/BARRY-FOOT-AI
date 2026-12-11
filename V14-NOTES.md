@@ -1,0 +1,1 @@
+V14: références de paiement aléatoires cryptographiques, validation téléphone et devise mobile, fusion des scores définitifs avec provenance. Contrôle syntaxique uniquement; SDK absent, API et paiements non validés.
