@@ -1,0 +1,1 @@
+V13: annulations persistantes, protection des scores archivés incomplets, nouvelle tentative historique après une heure en cas d’échec. Tests unitaires annulation: 4 réussis. Pas de validation réseau ni APK.
