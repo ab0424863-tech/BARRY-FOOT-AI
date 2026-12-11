@@ -1,0 +1,1 @@
+V22 : contrôle préalable SDK/Java/Node/backend, vérification de signature et identité du paquet APK, checksum portable sur les deux configurations CI. Aucun APK produit. SDK absent et accès réseau DNS non disponible. Aucun changement des API, statistiques, interfaces ou paiements. Signature debug uniquement, pas de test appareil.
