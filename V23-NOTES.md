@@ -1,0 +1,1 @@
+V23 : conservation des votes historiques et attribution à la source du score, validation des scores non négatifs, diagnostic TheSportsDB. Quatre assertions simulées. Aucun APK ni connexion réelle validés.
