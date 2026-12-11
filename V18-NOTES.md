@@ -1,0 +1,1 @@
+V18: conservative club aliases and normalization; six isolated assertions passed. League and kickoff checks remain mandatory for cross-provider matching. No live provider or payment validation, no calibration dataset, no full UI redesign, no APK. Java available; Gradle and sdkmanager missing. Aliases are deliberately limited and require real-data validation.
