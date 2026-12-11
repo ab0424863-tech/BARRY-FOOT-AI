@@ -10,7 +10,8 @@
     "preview": "vite preview",
     "clean": "rm -rf dist server.js",
     "lint": "tsc --noEmit",
-    "android:build": "bash scripts/build-android-apk.sh"
+    "android:build": "bash scripts/build-android-apk.sh",
+    "prebuild": "node scripts/generate-icons.js"
   },
   "dependencies": {
     "@google/genai": "^2.4.0",
