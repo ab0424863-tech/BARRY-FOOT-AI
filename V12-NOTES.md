@@ -1,0 +1,1 @@
+V12: optional daily historical refresh for the previous three UTC dates, after 06:00 UTC, with shared backfill lock. In-memory daily marker resets on restart; single instance only. No provider credentials or payment activation supplied. No APK built. Enable BARRY_AUTO_HISTORY=true on a persistent server. Calibration and UI redesign remain pending.
