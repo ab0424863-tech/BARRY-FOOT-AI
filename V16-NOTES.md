@@ -1,0 +1,1 @@
+V16: rapprochement des archives par identité ou noms/ligue/horaire, conservation des identifiants et blocage persistant des scores contradictoires. Les contradictions nécessitent une résolution manuelle future. Contrôle syntaxique uniquement; aucune activation API, calibration réelle, refonte graphique, validation paiement ou compilation APK.
