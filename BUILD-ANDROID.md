@@ -1,0 +1,3 @@
+# Compilation Android — environnement alternatif
+
+Configuration Codemagic Linux, Node 22, Java 21, Android SDK 35. Importer le projet dans un dépôt accessible à Codemagic et lancer android-apk. Le fichier APK de debug signé est vérifié par apksigner avant publication. Les versions Vite/TypeScript ont été ramenées à des familles stables compatibles avec les plugins choisis; leur résolution reste à tester en ligne. Le serveur Express doit être hébergé séparément et audité avant une utilisation réelle (authentification et paiements notamment). Aucun APK n'a été produit localement. Ne pas utiliser les clés ou identifiants de démonstration en production.
